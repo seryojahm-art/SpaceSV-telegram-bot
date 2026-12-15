@@ -1,0 +1,13 @@
+{
+  "name": "spacesv-telegram-bot",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SpaceSV multilingual astronomy Telegram bot",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

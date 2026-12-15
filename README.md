@@ -6,7 +6,7 @@
 
 ## Развёртывание на Render
 
-1. В Render создай новый Web Service и подключи репозиторий ser yoz jahm-art/SpaceSV-telegram-bot.
+1. В Render создай новый Web Service и подключи репозиторий seryojahm-art/SpaceSV-telegram-bot.
 2. Runtime: Node.
 3. Build Command: npm install
 4. Start Command: npm start
